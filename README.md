@@ -21,4 +21,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Aman5ingh19/DSA/tree/master/0258-add-digits) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Aman5ingh19/DSA/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Aman5ingh19/DSA/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Aman5ingh19/DSA/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
